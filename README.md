@@ -1,5 +1,45 @@
 # @capgo/capacitor-native-charts
 
+<!-- native-surface-hero -->
+<p align="center"><b>Charts with 10,000+ points that stay smooth. Line, area, candlestick, bar, and sparkline, rendered natively into an HTML <code>&lt;canvas&gt;</code>.</b></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-charts/main/assets/hero.png" alt="Native area chart with crosshair and price axis" width="720" /></p>
+<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+
+Trading, health, and IoT apps need large charts that update live, and JavaScript chart libraries slow down a phone WebView. **Native Charts draws the chart in native code**, reduces points to what the screen can show, and streams frames into a canvas element you style with CSS.
+
+## Why it's special
+
+- **It is just a `<canvas>`.** Rounded corners, `z-index`, CSS transforms, scrolling, and HTML modals on top all work, because the native frames land in a normal DOM element. No native view floating over your WebView, no transparent-WebView hacks.
+- **Real transparency.** Frames carry an alpha channel, so content floats over your own HTML, gradients, and photos.
+- **Touch goes back to native.** Drag, tap, and pinch on the canvas are sent to the native renderer in real time.
+- **Runs in the browser too.** The same API has a WebGL / Canvas2D preview, so you can build and test the UI on desktop before opening Xcode or Android Studio.
+- **Five chart types:** line, area, candlestick (OHLC), bar, and sparkline.
+- **Big data, smooth frames.** Min-max decimation keeps 10,000+ samples responsive.
+- **Live ticks.** Append points with `appendPoint()` without resending the whole series.
+- **Gestures included.** Crosshair scrubbing, pinch to zoom, and panning.
+
+## Try it in 30 seconds
+
+```bash
+npm install @capgo/capacitor-native-charts @capgo/capacitor-native-surface
+npx cap sync
+```
+
+```ts
+import { defineNativeChartsElement } from '@capgo/capacitor-native-charts';
+defineNativeChartsElement();
+```
+
+```html
+<native-charts-canvas chart-type="candlestick" demo-count="10000"></native-charts-canvas>
+```
+
+[Documentation](https://capgo.app/docs/plugins/native-charts/) · [All Native Surface libraries](https://capgo.app/libraries/) · [Demo app with every library](https://github.com/Cap-go/capacitor-native-surface/tree/main/example-app)
+
+<p align="center"><sub>Part of the <b>Native Surface</b> family: <a href="https://github.com/Cap-go/capacitor-native-surface">surface</a> · <a href="https://github.com/Cap-go/capacitor-native-shader">shader</a> · <a href="https://github.com/Cap-go/capacitor-native-3d">3d</a> · <a href="https://github.com/Cap-go/capacitor-native-charts">charts</a> · <a href="https://github.com/Cap-go/capacitor-native-popup">popup</a> · <a href="https://github.com/Cap-go/capacitor-native-lottie">lottie</a> · <a href="https://capgo.app/libraries/">all libraries</a></sub></p>
+<!-- /native-surface-hero -->
+
 <a href="https://capgo.app/?ref=plugin_native_charts"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-charts" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
