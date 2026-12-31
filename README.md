@@ -22,8 +22,8 @@ Trading, health, and IoT apps need large charts that update live, and JavaScript
 ## Try it in 30 seconds
 
 ```bash
-npm install @capgo/capacitor-native-charts @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-charts
+bunx cap sync
 ```
 
 ```ts
@@ -82,9 +82,11 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 ## Install
 
 ```bash
-npm install @capgo/capacitor-native-charts @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-charts
+bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure, no Podfile edits.
 
 ## Quick Start
 
