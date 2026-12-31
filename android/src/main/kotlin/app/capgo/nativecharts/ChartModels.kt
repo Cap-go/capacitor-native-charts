@@ -137,6 +137,8 @@ object ChartDataGenerator {
 }
 
 object ChartDecimator {
+    private const val MIN_VISIBLE_POINTS = 8
+
     val DEFAULT_ACCENT: Int = 0xFF22D3EE.toInt()
     val BULLISH_COLOR: Int = 0xFF10B981.toInt()
     val BEARISH_COLOR: Int = 0xFFF43F5E.toInt()
@@ -171,7 +173,7 @@ object ChartDecimator {
         if (total <= 1) return ChartIndexWindow(0, total)
         val clampedZoom = zoom.coerceIn(1.0, 64.0)
         val clampedPan = panOffset.coerceIn(0.0, 1.0)
-        val visibleCount = (total.toDouble() / clampedZoom).roundToInt().coerceIn(8, total)
+        val visibleCount = (total.toDouble() / clampedZoom).roundToInt().coerceIn(min(MIN_VISIBLE_POINTS, total), total)
         val maxStart = (total - visibleCount).coerceAtLeast(0)
         val startIdx = (maxStart.toDouble() * clampedPan).roundToInt()
         return ChartIndexWindow(startIdx, min(total, startIdx + visibleCount))
