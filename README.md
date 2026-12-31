@@ -4,7 +4,7 @@
 <p align="center"><b>Charts with 10,000+ points that stay smooth. Line, area, candlestick, bar, and sparkline, rendered natively into an HTML <code>&lt;canvas&gt;</code>.</b></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-charts/main/assets/hero.png" alt="Native area chart with crosshair and price axis" width="720" /></p>
-<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
 
 Trading, health, and IoT apps need large charts that update live, and JavaScript chart libraries slow down a phone WebView. **Native Charts draws the chart in native code**, reduces points to what the screen can show, and streams frames into a canvas element you style with CSS.
 
