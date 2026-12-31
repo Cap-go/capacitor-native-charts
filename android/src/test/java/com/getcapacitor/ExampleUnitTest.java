@@ -41,4 +41,13 @@ public class ExampleUnitTest {
         ChartValueBounds bounds = ChartDecimator.INSTANCE.scalarBounds(generated.getFirst(), window);
         assertTrue(bounds.getMaxValue() > bounds.getMinValue());
     }
+
+    @Test
+    public void visibleWindowHandlesSeriesShorterThanEightPoints() {
+        for (int total = 2; total < 8; total++) {
+            ChartIndexWindow window = ChartDecimator.INSTANCE.visibleWindow(total, 4.0, 0.5);
+            assertEquals(0, window.getStartIndex());
+            assertEquals(total, window.getEndIndex());
+        }
+    }
 }
