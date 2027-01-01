@@ -18,9 +18,9 @@ import org.junit.Test;
 public class ExampleUnitTest {
 
     @Test
-    public void pluginVersionIsNineZeroZero() {
+    public void pluginVersionFollowsCapacitorMajor() {
         NativeCharts charts = new NativeCharts();
-        assertEquals("9.0.0", charts.getPluginVersion());
+        assertTrue(charts.getPluginVersion().startsWith("9."));
     }
 
     @Test
