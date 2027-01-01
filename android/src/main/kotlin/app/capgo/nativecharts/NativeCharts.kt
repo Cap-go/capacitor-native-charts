@@ -2,7 +2,7 @@ package app.capgo.nativecharts
 
 class NativeCharts {
     companion object {
-        const val PLUGIN_VERSION = "9.0.0"
+        const val PLUGIN_VERSION = "9.0.2"
     }
 
     fun getPluginVersion(): String {
