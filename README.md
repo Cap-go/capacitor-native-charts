@@ -17,7 +17,7 @@ Trading, health, and IoT apps need large charts that update live, and JavaScript
 - **Five chart types:** line, area, candlestick (OHLC), bar, and sparkline.
 - **Big data, smooth frames.** Min-max decimation keeps 10,000+ samples responsive.
 - **Live ticks.** Append points with `appendPoint()` without resending the whole series.
-- **Gestures included.** Crosshair scrubbing, pinch to zoom, and panning.
+- **Gestures included.** Crosshair scrubbing and pinch to zoom; pan the viewport from code with `setViewport`.
 
 ## Try it in 30 seconds
 
@@ -68,7 +68,7 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 - **5 Chart Types:** `line`, `area` (vertical gradient fill), `candlestick` (OHLC with bullish/bearish wicks), `bar`, and `sparkline`.
 - **10,000+ Points at 60–120 FPS:** Native Accelerate/vDSP bounds scanning on iOS and min-max pixel-bucket decimation on iOS, Android, and Web.
-- **Interactive Gestures:** Pointer crosshair scrub tooltip with sample index & value, plus pinch-to-zoom and horizontal viewport panning.
+- **Interactive Gestures:** Pointer crosshair scrub tooltip with sample index & value, plus pinch-to-zoom; horizontal panning is set from code with `setViewport({ panOffset })`.
 - **Live Streaming Ticks:** Append real-time scalar or OHLC quotes via `appendPoint()` without re-serializing the entire series.
 - **True DOM `<canvas>` Compositing:** CSS `border-radius`, `z-index`, scrolling, HTML HUDs, and optional stacked RGB+Alpha transparency work natively.
 - **Zero-Framework Custom Element & Web Fallback:** Drop in `<native-charts-canvas>` or `NativeChartsSurface` and get a matching 60 FPS Canvas2D fallback in desktop browsers.
