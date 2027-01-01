@@ -1,7 +1,7 @@
 import Foundation
 
 @objc public class NativeCharts: NSObject {
-    public static let pluginVersion = "9.0.2"
+    public static let pluginVersion = "9.0.3"
 
     @objc public func getPluginVersion() -> String {
         return Self.pluginVersion

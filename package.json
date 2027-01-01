@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-native-charts",
-  "version": "9.0.2",
+  "version": "9.0.3",
   "description": "Capacitor plugin for high-frequency 60-120 FPS native GPU charts inside a DOM canvas with pinch-to-zoom, crosshair scrubbing, and live streaming ticks.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
