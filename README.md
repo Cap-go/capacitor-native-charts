@@ -11,7 +11,7 @@ Trading, health, and IoT apps need large charts that update live, and JavaScript
 ## Why it's special
 
 - **It is just a `<canvas>`.** Rounded corners, `z-index`, CSS transforms, scrolling, and HTML modals on top all work, because the native frames land in a normal DOM element. No native view floating over your WebView, no transparent-WebView hacks.
-- **Real transparency.** Frames carry an alpha channel, so content floats over your own HTML, gradients, and photos.
+- **Real transparency.** Set `alpha="true"` on the element (or `alpha: true` on `NativeChartsSurface`) and frames carry an alpha channel, so the chart floats over your own HTML, gradients, and photos.
 - **Touch goes back to native.** Drag, tap, and pinch on the canvas are sent to the native renderer in real time.
 - **Runs in the browser too.** The same API has a WebGL / Canvas2D preview, so you can build and test the UI on desktop before opening Xcode or Android Studio.
 - **Five chart types:** line, area, candlestick (OHLC), bar, and sparkline.
@@ -86,7 +86,10 @@ bun add @capgo/capacitor-native-charts
 bunx cap sync
 ```
 
-Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure, no Podfile edits.
+Native Surface comes with it: with Swift Package Manager (the Capacitor 9 default) and on Android, `cap sync` adds its native code. Nothing else to install or configure.
+
+- **CocoaPods apps** also run `bun add @capgo/capacitor-native-surface`, because Native Surface is not on the CocoaPods trunk and Capacitor only writes Podfile entries for packages the app lists.
+- If your app lists `@capgo/capacitor-native-surface` itself, keep it at 9.1.0 or later (`cap sync` stops with a message otherwise).
 
 ## Quick Start
 
